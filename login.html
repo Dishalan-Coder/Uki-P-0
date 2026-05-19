@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-grey-900 items-center justify-center min-h-screen">
+    <nav class="bg-white shadow-lg border-b-4 border-blue-500">
+            <div class="max-w-7xl mx-auto px-6 py-4">
+                <div class="flex items-center justify-between">
+                    <h1 class="text-2xl font-bold text-blue-600 tracking-wide">
+                        UKI Cohort-08
+                    </h1>
+
+                    <div class="flex items-center gap-4">
+                        <button
+                            onclick="window.location.href='ageCheck.html'"
+                            class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-2 rounded-xl font-semibold transition duration-300 shadow-md hover:scale-105">
+                            Check Age
+                        </button>
+
+                        <button
+                            onclick="window.location.href='register.html'"
+                            class="bg-white border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white px-5 py-2 rounded-xl font-semibold transition duration-300 shadow-md hover:scale-105">
+                            Register
+                        </button>
+
+                        <button
+                            onclick="window.location.href='login.html'"
+                            class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-2 rounded-xl font-semibold transition duration-300 shadow-md hover:scale-105">
+                            Login
+                        </button>
+
+                        <button
+                            onclick="window.location.href='index.html'"
+                            class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-2 rounded-xl font-semibold transition duration-300 shadow-md hover:scale-105">
+                            Home
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    <div class=" bg-grey-800 p-8 rounded-2xl shadow-lg w-[90%] max-w-md mx-auto mt-20">
+
+        <h1 class="text-3xl font-bold text-blue text-center mb-6">
+            Login Form
+        </h1>
+
+        <form id="loginForm" class="space-y-5">
+
+
+            <div>
+                <label class="block mb-2 font-semibold">
+                    Email
+                </label>
+
+                <input type="email" id="loginEmail" placeholder="Enter email" required
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            </div>
+
+
+            <div>
+                <label class="block mb-2 font-semibold">
+                    Password
+                </label>
+
+                <div class="relative">
+                    <input type="password" id="loginPassword" placeholder="Enter password" required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+                    <button type="button" id="toggleLoginPassword" class="absolute right-3 top-3 text-blue-600 font-semibold">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+
+            <button type="submit"
+                class="w-full bg-blue-500 hover:bg-blue-400 text-white font-semibold py-3 rounded-lg transition duration-300">
+                Login
+            </button>
+
+            <p id="loginMessage" class="text-center text-xl font-bold"></p>
+
+
+            <a href="register.html"
+                class="w-full bg-blue-500 hover:bg-blue-400 text-white font-semibold py-3 px-2 rounded-lg transition duration-300">
+                Register
+            </a>
+
+        </form>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
